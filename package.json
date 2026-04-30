@@ -1,0 +1,17 @@
+{
+  "name": "dynamic-form-builder-reference",
+  "version": "1.0.0",
+  "description": "Reference sample for efficiently building schema-driven dynamic forms.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "forms",
+    "dynamic-forms",
+    "form-builder",
+    "schema"
+  ],
+  "license": "MIT"
+}
